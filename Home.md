@@ -1,4 +1,4 @@
-## 環境構築 -rubyとrailsを入れるまで-
+## Install ruby and rails
 
 #### Install rbenv
 rubyのバージョンを管理できるrbenvを使ってrubyを入れる
@@ -39,9 +39,33 @@ gemとはrubyのライブラリを依存関係を解決してインストール�
  $ rbenv rehash
 ```
 
-#### Install rails application
-https://github.com/nonotakujet/doyanavi
-に記載したREADME.mdの手順を実行して、railsを動かす
+## Install doyanavi
 
-#### Install doyanavi
+#### Clone this repository
+```bash
+git clone https://github.com/nonotakujet/doyanavi.git
+```
+
+#### Install dependence gem files
+`./Gemfile`に設定したgemファイルをInstallする
+```bash
+bundle install --without production
+```
+
+#### Create DB Table
+```bash
+bundle exec rake RAILS_ENV=development db:migrate
+```
+
+#### Start Server
+```bash
+rails server
+```
+
+---
+
+Access to `http://localhost:3000`
+
+無事railsのページが表示されたらok
+
 

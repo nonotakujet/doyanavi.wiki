@@ -49,6 +49,7 @@ git clone https://github.com/nonotakujet/doyanavi.git
 #### Install dependence gem files
 `./Gemfile`に設定したgemファイルをInstallする
 ```bash
+cd doyanavi
 bundle install --without production
 ```
 
